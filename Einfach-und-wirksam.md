@@ -1,4 +1,5 @@
 # Vergrößere deinen Handabdruck, verringere deinen Fußabdruck!
+[Lese hier weiter, wie es geht](https://github.com/OttoCFF/sustainable_creatives_toolkit/wiki/Hand%E2%80%90-und-Fu%C3%9Fabdruck)
 
 # Manifeste und Pledges unterzeichnen 
 und über die eigene Website und Social Media kommunizieren.
