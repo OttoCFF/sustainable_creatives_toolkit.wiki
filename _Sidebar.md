@@ -1,3 +1,3 @@
-Kreativtools
-Grafik- und Kommunikationsdesign
-Materialien
+* Kreativtools
+* Grafik- und Kommunikationsdesign
+* Materialien
