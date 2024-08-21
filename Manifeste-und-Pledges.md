@@ -4,7 +4,7 @@ Manifeste und Pledges unterzeichnen und über die eigene Website und Social Medi
 * OSLO MANIFESTO Design and Architecture for the SDGs [Download Oslo Manifesto in deutscher Übersetzung, PDF](https://github.com/OttoCFF/sustainable_creatives_toolkit/blob/a89e41ad13d90e6ca46256eb8a1ee0ea12c0054f/Das%20Oslo%20Manifest%20-%20Deutsch.pdf)
 * F1rst Things F1rst Manifest https://www.firstthingsfirst2020.org/german 
 * Clean Creatives Pledge https://cleancreatives.org/creatives 
-* Gemeinwohl-Ökonomie https://web.ecogood.org/de/
+* Gemeinwohl-Ökonomie https://www.econgood.org/ DE: https://germany.econgood.org/
 * Sustainable Web Manifesto https://www.sustainablewebmanifesto.com/  
 * The Ethical Move Pledge for transparent, responsible and honest marketing https://www.theethicalmove.org/pledge/
 * Ökologische Geschäftsreisen https://lovingtheatmosphere.org  
