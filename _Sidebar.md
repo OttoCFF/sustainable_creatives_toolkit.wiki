@@ -9,3 +9,4 @@
 * als Hilfsmittel
 * 
 ### Autorinnen und Autoren
+* [Wer hier schreibt …](https://github.com/OttoCFF/sustainable_creatives_toolkit/wiki/Autorinnen-und-Autoren)
