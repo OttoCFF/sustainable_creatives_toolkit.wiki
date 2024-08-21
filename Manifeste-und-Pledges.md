@@ -10,7 +10,6 @@ Manifeste und Pledges unterzeichnen und über die eigene Website und Social Medi
 * Ökologische Geschäftsreisen https://lovingtheatmosphere.org  
 * Werde Earth Protector https://www.stopecocide.de/werde-earth-protector 
 * Creative Climate Disclosure https://www.creativeandclimate.com 
-* Clean Creatives Pledge https://cleancreatives.org/creatives 
 * Gute Seiten https://gute-seiten.org/kriterien/
 * Gemeinschaftswerk Nachhaltigkeit: https://gemeinschaftswerk-nachhaltigkeit.de/
 * Ziele für nachhaltige Entwicklung (SDGs) (Logos - vor Verwendung Bedingungen lesen): https://www.un.org/sustainabledevelopment/news/communications-material/
