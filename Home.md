@@ -10,7 +10,12 @@ Die Autorinnen und Autoren halten sich an den Code of Conduct der Creatives for 
 
 Um die Beiträge nachvollziehbar zu gestalten, sind die Verfassenden dazu angehalten, in der Autor:innen-Übersicht eine Kurz-Vita (Link zu Website oder LinkedIn-Profil reicht) zu hinterlassen und ihre Beiträge zu kennzeichnen.
 
+Alle Beiträge stehen unter der [Creative-Commons-Lizenz CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de)
+
 ## Was ist nicht erwünscht?
 Direkte Werbung für kommerzielle Produkte und Services ist nicht gestattet.
 Wird auf konkrete Produkte oder Services hingewiesen, muss eine Unbedenklichkeitserklärung vom Verfassenden hinzugefügt werden.
+
+## Wer kann das Toolkit wie nutzen?
+Jede und jeder kann die Informationen nutzen und weitergeben. Alle Beiträge stehen unter der [Creative-Commons-Lizenz CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de) und sind mit CC BY-SA 4.0, Creatives For Future zu kennzeichnen.
 
