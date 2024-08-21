@@ -8,7 +8,7 @@ Hinweis: Viele lokale Stadtwerke bieten Ökostrom an. Es lohnt sich aber, das ge
 * Bürgerwerke https://buergerwerke.de/ 
 * Green Planet Energy https://green-planet-energy.de/privatkunden.html 
 
-Weitere Anbieter siehe **Robin Wood** https://www.robinwood.de/oekostromreport und **Wirklich Grün** https://wirklich-gruen.de/ (von den Parents 4 Future).
+<!-- Weitere Anbieter siehe **Robin Wood** https://www.robinwood.de/oekostromreport und **Wirklich Grün** https://wirklich-gruen.de/ (von den Parents 4 Future). -->
 
 # Bank wechseln
 
