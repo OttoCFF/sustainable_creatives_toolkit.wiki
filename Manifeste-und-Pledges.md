@@ -1,6 +1,6 @@
 Manifeste und Pledges unterzeichnen und über die eigene Website und Social Media kommunizieren
 
-* AGD-Charta für nachhaltiges Design, Braunschweig, 2009 (Download über AGD-Website)
+* AGD-Charta für nachhaltiges Design, Braunschweig, 2009 [Download PDF](https://github.com/OttoCFF/sustainable_creatives_toolkit/blob/efab5ec8a9cfc49e4480d14a797e145471c78ac7/AGD_Charta_Nachhaltiges_Design-DE.pdf)
 * OSLO MANIFESTO Design and Architecture for the SDGs (Download Oslo Manifesto in deutscher Übersetzung, PDF)
 * F1rst Things F1rst Manifest https://www.firstthingsfirst2020.org/german 
 * Clean Creatives Pledge https://cleancreatives.org/creatives 
