@@ -1,3 +1,5 @@
+# Vergrößere deinen Handabdruck, verringere deinen Fußabdruck!
+
 # Manifeste und Pledges unterzeichnen 
 und über die eigene Website und Social Media kommunizieren.
 Siehe dazu unsere [ausführliche Liste](https://github.com/OttoCFF/sustainable_creatives_toolkit/wiki/Manifeste-und-Pledges).
@@ -30,3 +32,8 @@ Der FairFinanceGuide prüft Banken regelmäßig auf festgelegte Kriterien und gi
 * Deutschland-Ticket kaufen und mehr Bahn und ÖPNV fahren https://www.bahn.de/angebot/regio/deutschland-ticket
 * Mitfahrgelegenheiten, Carsharing und Mietservice nutzen
 * wenn schon Auto, dann bitte E-Kleinwagen https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektroauto/kleinwagen-marktuebersicht/ (abgerufen 21.8.2024)
+
+# Für Mitarbeiter:innen
+* Schaut die Klimaschutz Roadmap der Employees for Future an: Hier gibt es Schritte, Tipps und Hinweise, wie Mitarbeiter:innen tätig werden können: https://www.employeesforfuture.org/klimaschutz-roadmap/ 
+* Fragt eure:n Arbeitgeber:in, ob du ein Nachhaltigkeitsteam gründen darfst.
+* engagiere dich!
