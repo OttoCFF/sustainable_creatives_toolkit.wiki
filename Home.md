@@ -7,7 +7,7 @@
 
 ## About Sustainable Creatives Toolkit Wiki <a name="abschnitt1"></a>
 Das Sustainable Creatives Toolkit Wiki ist ein Projekt der [Creatives For Future (Deutschland)](https://creativesforfuture.de/)
-Dieses Wiki wird stetig weiterentwickelt. Beteiligt euch gerne, schaut in die Issuse oder meldet euch an hoi@creativesforfuture.de.
+Dieses Wiki wird stetig weiterentwickelt. Beteiligt euch gerne, schaut in die [Issuse](https://github.com/OttoCFF/sustainable_creatives_toolkit/issues) oder meldet euch an hoi@creativesforfuture.de.
 
 ## Welche Informationen werden hier gesammelt? <a name="abschnitt2"></a>
 Checkliste n und alle Informationen, die die Grundlage für das nachhaltige Arbeiten von Kreativen, besonders aus dem Bereich Design, Marketing und Text, bilden.
