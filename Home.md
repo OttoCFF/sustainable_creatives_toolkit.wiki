@@ -1,7 +1,7 @@
 **Table of Contents**
-1. [About Sustainable Creatives Toolkit Wiki](#About Sustainable Creatives Toolkit Wiki)
+1. [About Sustainable Creatives Toolkit Wiki](#abschnitt1)
 
-# About Sustainable Creatives Toolkit Wiki <a name="About Sustainable Creatives Toolkit Wiki"></a>
+# About Sustainable Creatives Toolkit Wiki <a name="abschnitt1"></a>
 Das Sustainable Creatives Toolkit Wiki ist ein Projekt der [Creatives For Future (Deutschland)](https://creativesforfuture.de/)
 
 ## Welche Informationen werden hier gesammelt?
