@@ -1,2 +1,4 @@
 # Welcome to the sustainable_creatives_toolkit wiki!
-eine Initiative der Creatives For Future (Deutschland)
+ein Projekt der Creatives For Future (Deutschland)
+## Welche Informationen werden hier gesammelt?
+## Wer kann hier beitragen?
