@@ -1,3 +1,7 @@
+# Manifeste und Pledges unterzeichnen 
+und über die eigene Website und Social Media kommunizieren.
+Siehe dazu unsere [ausführliche Liste](https://github.com/OttoCFF/sustainable_creatives_toolkit/wiki/Manifeste-und-Pledges).
+
 # Produktion
 
 Der UmDEX/print hilft Kund:innen beim Finden der richtigen Druckerei in der eigenen Region: auf Basis offizieller, zumeist staatlicher Umweltlabels. —https://www.umdex.de/umdex-website/
