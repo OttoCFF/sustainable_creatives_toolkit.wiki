@@ -6,3 +6,6 @@
 ### Hand & Fuß | Hardware
 * Materialien
 ### Software
+* als Hilfsmittel
+* 
+### Autorinnen und Autoren
