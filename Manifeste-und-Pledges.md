@@ -12,5 +12,5 @@ Manifeste und Pledges unterzeichnen und über die eigene Website und Social Medi
 * Creative Climate Disclosure https://www.creativeandclimate.com 
 * Gute Seiten https://gute-seiten.org/kriterien/
 * Gemeinschaftswerk Nachhaltigkeit: https://gemeinschaftswerk-nachhaltigkeit.de/
-* Ziele für nachhaltige Entwicklung (SDGs) (Logos - vor Verwendung Bedingungen lesen): https://www.un.org/sustainabledevelopment/news/communications-material/
-* Inner Development Goals (IDGs) (Logos - vor Verwendung Bedingungen lesen): https://www.innerdevelopmentgoals.org/resources-2
+* Ziele für nachhaltige Entwicklung (SDGs): https://www.un.org/sustainabledevelopment/news/communications-material/  _(Logos - vor Verwendung Bedingungen lesen)_
+* Inner Development Goals (IDGs): https://innerdevelopmentgoals.org/framework/ DE: https://drive.google.com/file/d/1myZOLhmPe5wJVto8d8KUm-FWsLSLivte/edit  _(Logos - vor Verwendung Bedingungen lesen)_
