@@ -14,7 +14,7 @@ Checkliste n und alle Informationen, die die Grundlage für das nachhaltige Ar
 
 ## Wer kann hier beitragen? <a name="abschnitt3"></a>
 Jede und jeder kann hier seine Informationen und Erfahrungen beitragen.
-Die Autorinnen und Autoren halten sich an den Code of Conduct der Creatives for Future. [CoC_CFF]()
+Die Autorinnen und Autoren halten sich an den Code of Conduct der Creatives for Future. [CoC_CFF](https://github.com/OttoCFF/sustainable_creatives_toolkit/blob/main/documents/CFF-CodeOfConduct-01_Nov_2023.pdf)
 
 Um die Beiträge nachvollziehbar zu gestalten, sind die Verfassenden dazu angehalten, in der Autor:innen-Übersicht eine Kurz-Vita (Link zu Website oder LinkedIn-Profil reicht) zu hinterlassen und ihre Beiträge zu kennzeichnen.
 
